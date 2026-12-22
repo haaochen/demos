@@ -1,0 +1,108 @@
+# Lumen product analytics: dual light/dark theme.
+# Violet primary with a fuchsia accent slot, Sora headings, Inter body text,
+# rounder corners, and airy padding; the settings appearance toggle stays on.
+# Categorical palettes were checked with the dataviz validator in both modes
+# (adjacent pairs pass; the first three slots also pass all pairs, so the three
+# platforms stay distinguishable in any chart).
+
+[theme]
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Sora':https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+codeFontSize = "13px"
+headingFontSizes = ["30px", "22px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [650, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 600
+baseRadius = "1rem"
+buttonRadius = "0.75rem"
+showWidgetBorder = true
+showSidebarBorder = false
+linkUnderline = false
+paddingTop = "1.5rem"
+paddingBottom = "4rem"
+
+[theme.light]
+primaryColor = "#7C3AED"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F4FB"
+codeBackgroundColor = "#F6F4FB"
+textColor = "#1A1625"
+linkColor = "#6D28D9"
+borderColor = "#E9E5F2"
+codeTextColor = "#4C3D6B"
+blueColor = "#0284C7"
+greenColor = "#15803D"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+redColor = "#DC2626"
+violetColor = "#7C3AED"
+grayColor = "#6E6A7C"
+chartCategoricalColors = [
+    "#7C3AED",
+    "#0D9488",
+    "#D97706",
+    "#C026D3",
+    "#65A30D",
+    "#0284C7",
+    "#E11D48",
+    "#4F46E5",
+]
+chartSequentialColors = [
+    "#F5F3FF",
+    "#EDE9FE",
+    "#DDD6FE",
+    "#C4B5FD",
+    "#A78BFA",
+    "#8B5CF6",
+    "#7C3AED",
+    "#6D28D9",
+    "#5B21B6",
+    "#4C1D95",
+]
+dataframeBorderColor = "#E9E5F2"
+dataframeHeaderBackgroundColor = "#FAF9FD"
+dataframeHeaderTextColor = "#5E5A6E"
+
+[theme.dark]
+primaryColor = "#7C3AED"
+backgroundColor = "#0E0B16"
+secondaryBackgroundColor = "#17141F"
+codeBackgroundColor = "#17141F"
+textColor = "#ECE9F5"
+linkColor = "#C4B5FD"
+borderColor = "#2A2535"
+codeTextColor = "#D4CCEA"
+blueColor = "#38BDF8"
+greenColor = "#4ADE80"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+redColor = "#F87171"
+violetColor = "#A78BFA"
+grayColor = "#948FA6"
+chartCategoricalColors = [
+    "#8B5CF6",
+    "#0D9488",
+    "#D97706",
+    "#D946EF",
+    "#65A30D",
+    "#0284C7",
+    "#F43F5E",
+    "#6366F1",
+]
+chartSequentialColors = [
+    "#1C1530",
+    "#271B45",
+    "#33215C",
+    "#402775",
+    "#4F2E91",
+    "#6136B0",
+    "#7445CF",
+    "#8B5CF6",
+    "#A78BFA",
+    "#C4B5FD",
+]
+dataframeBorderColor = "#2A2535"
+dataframeHeaderBackgroundColor = "#141119"
+dataframeHeaderTextColor = "#A9A3BC"

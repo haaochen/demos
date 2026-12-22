@@ -9,6 +9,13 @@ its own `requirements.txt`. All data is synthetic.
 | [`forecasting-app`](forecasting-app) | Forecasting apps: Cairn Demand lab, a Monte Carlo demand and pricing simulator with what-if levers | [forecasting-app-demo.streamlit.app](https://forecasting-app-demo.streamlit.app/) |
 | [`workflow-app`](workflow-app) | Workflow apps: Cairn Reorder desk, a review queue where planners approve the purchase orders an AI agent proposes | [workflow-app-demo.streamlit.app](https://workflow-app-demo.streamlit.app/) |
 | [`agent-app`](agent-app) | AI chat and agent apps: Cairn Analyst, a chat-based analyst that shows its steps, streams its answers, opens its analysis in a canvas, and drafts orders people approve | [agent-app-demo.streamlit.app](https://agent-app-demo.streamlit.app/) |
+| [`ops-pulse`](ops-pulse) | Dashboards: Pulse, a live SRE console with a bento of streaming charts that refreshes every 2 seconds, a latency heatmap that focuses the page, and an incident drawer | — |
+| [`fleet-logistics`](fleet-logistics) | Dashboards: Atlas, a map-first logistics control tower where clicking a hub or lane cross-filters every card, with a sankey drill-down and shipment journeys | — |
+| [`product-analytics`](product-analytics) | Dashboards: Lumen, product analytics across four pages that share one URL-bound toolbar, with a brushed date range, funnel and cohort drill-downs | — |
+| [`portfolio-terminal`](portfolio-terminal) | Dashboards: Meridian, a dark portfolio terminal with candlesticks over volume, a selectable holdings treemap, keyboard shortcuts, and an order ticket | — |
+| [`sustainability-report`](sustainability-report) | Reports: Verdant, a long-form sustainability report with a net-zero scenario explorer, a sunburst drill-down, a sankey of energy flows, and a calendar heatmap | — |
 
-The apps run on Streamlit Community Cloud, so one that has been idle may take a
-moment to wake up.
+The apps with a live demo run on Streamlit Community Cloud, so one that has been
+idle may take a moment to wake up. The dashboards without one pin a preview build
+of Streamlit in their `requirements.txt`; run them locally with
+`pip install -r requirements.txt` and `streamlit run streamlit_app.py`.

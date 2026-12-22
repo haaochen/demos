@@ -1,0 +1,79 @@
+# Meridian terminal: locked dark theme.
+# Near-black surfaces, hairline borders, small radii, compact type, and an amber
+# accent. The categorical palette opens with amber and was checked for
+# color-vision deficiencies on the #08090B surface (adjacent pairs).
+# Up/down colors: greenColor and redColor are a color-blind-safe blue (up) and
+# orange (down), the poles of chartDivergingColors. st.metric deltas and
+# candlesticks follow them on their own (error alerts turn orange too).
+
+[theme]
+base = "dark"
+# A burnt amber: white button labels reach 4.5:1 and the color still reads
+# 4.4:1 as text on the page. Brighter ambers fail white labels.
+primaryColor = "#B36205"
+backgroundColor = "#08090B"
+secondaryBackgroundColor = "#14161B"
+codeBackgroundColor = "#101216"
+textColor = "#D9DCE3"
+linkColor = "#F2A93B"
+borderColor = "#1F232B"
+codeTextColor = "#F2A93B"
+orangeColor = "#F07D3A"
+yellowColor = "#E8A33D"
+blueColor = "#4D90D8"
+greenColor = "#4D90D8"
+redColor = "#F07D3A"
+violetColor = "#8E71D6"
+grayColor = "#7D8594"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+baseFontSize = 13
+baseFontWeight = 400
+codeFontSize = "12px"
+headingFontSizes = ["20px", "15px", "13px", "13px", "12px", "11px"]
+headingFontWeights = [600, 600, 600, 500, 500, 500]
+metricValueFontSize = "1.45rem"
+metricValueFontWeight = 600
+baseRadius = "3px"
+buttonRadius = "3px"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "0.5rem"
+paddingBottom = "1.5rem"
+chartCategoricalColors = [
+    "#CD8000",
+    "#8E71D6",
+    "#00A295",
+    "#4087DE",
+    "#CD5394",
+    "#73A434",
+]
+chartSequentialColors = [
+    "#5E4123",
+    "#704E28",
+    "#845B2C",
+    "#976831",
+    "#AB7636",
+    "#C0853A",
+    "#D5933E",
+    "#EAA242",
+    "#FFB146",
+    "#FFC14A",
+]
+chartDivergingColors = [
+    "#F07D3A",
+    "#CA7241",
+    "#A66644",
+    "#825945",
+    "#5F4D43",
+    "#465261",
+    "#4A6787",
+    "#4C7BAF",
+    "#4D90D8",
+    "#4BA5FF",
+]
+dataframeBorderColor = "#1A1D24"
+dataframeHeaderBackgroundColor = "#0E1014"
+dataframeHeaderTextColor = "#8A93A3"

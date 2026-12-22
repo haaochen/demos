@@ -1,0 +1,132 @@
+# Verdant editorial theme: dual light/dark.
+# Paper-toned light mode and a deep green-black dark mode, forest-green primary,
+# Newsreader serif headings over Public Sans body text, generous spacing.
+#
+# The categorical palettes (forest, ochre, slate, clay, teal, plum) were checked
+# with the dataviz validator against each mode's background: lightness band,
+# chroma floor, adjacent-pair CVD separation, normal-vision floor, and contrast.
+# The sequential ramps are one warm "carbon" hue (sand -> rust -> umber) for
+# continuous heatmaps, light to dark in light mode and dark to light in dark mode.
+
+[theme]
+font = "'Public Sans':https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+headingFont = "'Newsreader':https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..800;1,6..72,300..800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 16
+baseFontWeight = 400
+codeFontSize = "0.85rem"
+headingFontSizes = ["3.4rem", "2.15rem", "1.5rem", "1.2rem", "1.05rem", "0.95rem"]
+headingFontWeights = [500, 500, 600, 600, 600, 600]
+metricValueFontSize = "2.25rem"
+metricValueFontWeight = 500
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "2.5rem"
+paddingBottom = "6rem"
+
+[theme.sidebar]
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+
+[theme.light]
+primaryColor = "#22603F"
+backgroundColor = "#FAF8F2"
+secondaryBackgroundColor = "#F1EDE2"
+codeBackgroundColor = "#F1EDE2"
+textColor = "#1B2420"
+linkColor = "#22603F"
+borderColor = "#E3DDCD"
+codeTextColor = "#2F4A3B"
+greenColor = "#2E7D4F"
+redColor = "#B23A2B"
+orangeColor = "#B8661A"
+yellowColor = "#A8860C"
+blueColor = "#2F6BA8"
+violetColor = "#7A4B8C"
+grayColor = "#6B746E"
+chartCategoricalColors = [
+    "#267543",
+    "#BC7D19",
+    "#316BA9",
+    "#C75C3A",
+    "#0A9A96",
+    "#8F4478",
+]
+chartSequentialColors = [
+    "#FAEDD9",
+    "#F2D6AF",
+    "#ECBE86",
+    "#E6A560",
+    "#DC8C45",
+    "#CF7231",
+    "#BB5B27",
+    "#A24723",
+    "#843821",
+    "#652D1E",
+]
+dataframeBorderColor = "#E3DDCD"
+dataframeHeaderBackgroundColor = "#F4F1E8"
+dataframeHeaderTextColor = "#4E5852"
+
+[theme.dark]
+primaryColor = "#3A8F60"
+backgroundColor = "#0F1512"
+secondaryBackgroundColor = "#18201B"
+codeBackgroundColor = "#18201B"
+textColor = "#E6ECE6"
+linkColor = "#7FC79B"
+borderColor = "#29332D"
+codeTextColor = "#BFD3C5"
+greenColor = "#5CC48A"
+redColor = "#F07B67"
+orangeColor = "#F0A15A"
+yellowColor = "#E6C25A"
+blueColor = "#7DB0E8"
+violetColor = "#C39BD6"
+grayColor = "#8E9A92"
+chartCategoricalColors = [
+    "#2A824A",
+    "#C48725",
+    "#4C83C0",
+    "#CB6443",
+    "#16A7A3",
+    "#9F4D86",
+]
+chartSequentialColors = [
+    "#332214",
+    "#4A2E17",
+    "#653815",
+    "#83461B",
+    "#A15421",
+    "#BB672C",
+    "#D07F3A",
+    "#DF9A54",
+    "#EBB678",
+    "#F3D2A4",
+]
+dataframeBorderColor = "#29332D"
+dataframeHeaderBackgroundColor = "#141B17"
+dataframeHeaderTextColor = "#A9B6AD"
+
+[theme.light.sidebar]
+backgroundColor = "#F3F0E7"
+secondaryBackgroundColor = "#E9E4D6"
+codeBackgroundColor = "#E9E4D6"
+textColor = "#1B2420"
+codeTextColor = "#2F4A3B"
+borderColor = "#E0D9C7"
+primaryColor = "#22603F"
+linkColor = "#22603F"
+
+[theme.dark.sidebar]
+backgroundColor = "#0B100D"
+secondaryBackgroundColor = "#151C18"
+codeBackgroundColor = "#151C18"
+textColor = "#E6ECE6"
+codeTextColor = "#BFD3C5"
+borderColor = "#25302A"
+primaryColor = "#3A8F60"
+linkColor = "#7FC79B"

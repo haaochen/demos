@@ -1,0 +1,56 @@
+# Pulse: a locked dark mission-control theme.
+# Graphite surfaces, one electric-blue accent (4.5:1 behind white button text),
+# and Streamlit's built-in status colors kept for health states only.
+# The categorical palette passes the dataviz validator on #0B0D12 (adjacent
+# pairs for all six slots, all pairs for the first three, which the region and
+# error-class charts use). The sequential ramp is a semantic heat scale for the
+# latency heatmap: dark (fast, close to the surface) to bright (slow).
+
+[theme]
+base = "dark"
+primaryColor = "#2F6BFF"
+backgroundColor = "#0B0D12"
+secondaryBackgroundColor = "#151922"
+codeBackgroundColor = "#151922"
+textColor = "#E6E9F0"
+linkColor = "#7AA2FF"
+borderColor = "#232936"
+codeTextColor = "#B9C4DA"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "12.5px"
+headingFontSizes = ["30px", "20px", "16px", "14px", "13px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.7rem"
+metricValueFontWeight = 600
+baseRadius = "0.5rem"
+buttonRadius = "0.45rem"
+showWidgetBorder = true
+paddingTop = "0.5rem"
+paddingBottom = "2rem"
+chartCategoricalColors = [
+    "#1D84F5",
+    "#079A94",
+    "#B45BC8",
+    "#C26E12",
+    "#7F76DC",
+    "#5D9850",
+]
+chartSequentialColors = [
+    "#161634",
+    "#24174F",
+    "#3A1768",
+    "#571A73",
+    "#762273",
+    "#962F6B",
+    "#B5425B",
+    "#D25D45",
+    "#EA842B",
+    "#F7B93A",
+]
+dataframeBorderColor = "#232936"
+dataframeHeaderBackgroundColor = "#11141B"
+dataframeHeaderTextColor = "#9AA3B5"
