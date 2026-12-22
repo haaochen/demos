@@ -1,5 +1,7 @@
 # Pulse · Service health
 
+**Live demo:** [ops-pulse-demo.streamlit.app](https://ops-pulse-demo.streamlit.app/)
+
 A live SRE console for a fictional payments platform: 12 services in three regions, two open
 incidents, and a 30-day error budget. Every number is computed from the clock with seeded noise,
 so all viewers see the same values and the charts stream as time passes.

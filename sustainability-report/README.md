@@ -1,5 +1,7 @@
 # Verdant sustainability report
 
+**Live demo:** [sustainability-report-demo.streamlit.app](https://sustainability-report-demo.streamlit.app/)
+
 An interactive annual sustainability report for a fictional manufacturer with six sites: emissions
 by scope, energy use, grid carbon intensity, site benchmarks, and a pathway to net zero by 2040.
 It reads like a long-form report (centered layout, numbered chapters, unframed figures) rather

@@ -1,5 +1,7 @@
 # Meridian: portfolio terminal
 
+**Live demo:** [portfolio-terminal-demo.streamlit.app](https://portfolio-terminal-demo.streamlit.app/)
+
 A dark, dense markets terminal for a fictional multi-asset fund (25 holdings, two years of daily
 OHLCV from a seeded factor model, a 70/30 benchmark). Native Streamlit only: no custom CSS.
 

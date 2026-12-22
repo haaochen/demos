@@ -1,5 +1,7 @@
 # Lumen · product analytics
 
+**Live demo:** [lumen-analytics-demo.streamlit.app](https://lumen-analytics-demo.streamlit.app/)
+
 Product analytics for a fictional collaboration app (web, iOS, Android; Free, Pro, Team; six
 months of mock data), built with native Streamlit only: no custom CSS, HTML, or components.
 
