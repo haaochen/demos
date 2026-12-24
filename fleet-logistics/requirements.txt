@@ -1,4 +1,4 @@
-https://core-previews.s3-us-west-2.amazonaws.com/pr-18543/streamlit-1.69.0-py3-none-any.whl
+https://core-previews.s3-us-west-2.amazonaws.com/pr-18611/streamlit-1.69.0-py3-none-any.whl
 pandas>=2.2,<3
 numpy>=1.26,<3
 pydeck>=0.9

@@ -190,11 +190,12 @@ def emissions_figure(filters: data.Filters) -> None:
 def _slice(index: int | None) -> tuple[str | None, str | None]:
     """Map a sunburst data index to its scope and category.
 
-    ECharts numbers the nodes depth-first, starting with its implicit root at 0.
+    The indices number the nodes depth-first (each scope before its
+    categories), starting at 0 with the first scope.
     """
     if index is None:
         return None, None
-    flat: list[tuple[str | None, str | None]] = [(None, None)]
+    flat: list[tuple[str | None, str | None]] = []
     for scope in data.SCOPES:
         flat.append((scope, None))
         flat.extend((scope, c) for c in data.CATEGORIES[scope])

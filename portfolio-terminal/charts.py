@@ -235,9 +235,10 @@ def holdings_treemap(table: pd.DataFrame, selected: str | None) -> Option:
 def treemap_node_names(option: Option) -> list[str]:
     """Node names in the order of the treemap's selection ``data_indices``.
 
-    ECharts indexes tree nodes depth-first, starting with a hidden root.
+    The indices number the nodes depth-first (each sector before its holdings),
+    starting at 0 with the first sector.
     """
-    names = [option["series"][0]["name"]]
+    names: list[str] = []
 
     def visit(nodes: list[Option]) -> None:
         for node in nodes:
